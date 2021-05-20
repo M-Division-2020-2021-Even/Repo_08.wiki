@@ -1,4 +1,4 @@
-# GROUP MEMBERS
+# Group Members
 |SL.NO|STUDENT NAME|STUDENT USN|ROLL NO|
 |-----|------------|-----------|-------|
 |1|ROHAN KULKARNI|01FE20BEC142|1337|
