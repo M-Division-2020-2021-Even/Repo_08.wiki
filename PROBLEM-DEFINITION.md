@@ -20,22 +20,22 @@
 |16|how the rope can be launched to  target vertically or horizontally?| The lines or ropes can be deployed with a grappling hook made from titanium and allow for shipping vessels.| Function|
 |17|Where to store rope?|Cardboard box is a good option |Function|
 
-## Problem Definition: [objective]
+## Problem Definition 1.1: [objective]
 >The device should launch hook for at least 20-30 meters. Machine should be portable ,
  material of rope should be Dacron or spectra. Hook must be made up of Aluminium or Titanium
 
-## Problem Definition: [Constrain]
+## Problem Definition 1.2: [Constrain]
 >The device should weigh  around 2-3 kilograms ,it should be reasonable and highly efficient. 
 Cost must not exceed 2500 rupees .Weight OF hook must be around 500-600 grams.
 
 
-## Problem Definition: [Function]
+## Problem Definition 1.3: [Function]
 > Two stepper motors should rotate in opposite directions throw away rope, Rubber wheels must be used to throw rope
  , cardboard box should  store rope.
 
 
 
-## Problem Definition :
+## Problem Definition Statement 1.4 :
 
 > Design a pneumatic line thrower. Machine should launch a distance of 20-30 meters, should be portable, rope must be made up of Dacron or spectra and hook must be made up of Titanium or Aluminium to hold the target accurately. The weight of machine should be 2-3 kilograms and hook must be 500-600 grams. Cost must not exceed 2500 rupees and should be highly efficient. Device consists of two stepper motors with both opposite spin where rubber wheels are attached to them. Cardboard box can store the rope.
 
