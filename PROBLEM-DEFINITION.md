@@ -26,6 +26,6 @@
 should be portable and handy to carry with weight of machine should be less than 2-3  kilograms. 
 Rope must be made up of dacron or spectra so that machine must be durable and user friendly.
 It should launch hook to cover a distance of 20 - 30 meters . 
-The lines or ropes should be deployed with a grappling hook made from titanium and allow for shipping vessels.
-on launching hook should be good enough to catch target perfectly.
+The lines or ropes should  deploy  a grappling hook made from titanium and allow for shipping vessels.
+
 
