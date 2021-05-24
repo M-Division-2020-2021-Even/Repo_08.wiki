@@ -14,11 +14,11 @@
 |10|what is the cost of whole project?|Cost must not exceed 2500 rupees| Constraints|
 |11|weight of whole machine?|The weight of whole machine is 2-3 kg.| Constraints|
 |12|what is rotating speed of wheel?|The wheels should rotate at its maximum speed app 10-15 m/sec| Objective|
-|13|minimum force with which the rope must launch rthe given target?|The force the rope must be launched is approximately 10-20 newtons.| Constraint|
-|14|how launched rope can hold a given target?|It applies newton 3rd law, where rope launcher is largely determined by the weight of the projectile and amount of pressure and force applied| Function|
-|15|ropes used for water rescue?|Ropes are used to draw larger ,stronger ropes and cables across a body of water or geological obstacle.| Function|
+|13|minimum force with which the rope must launch to the given target?|The force the rope must be launched is approximately 10-20 newtons.| Constraint|
+|14|How rope is launched??|  two stepper motors  rotate in opposite directions throws away rope | Function|
+|15|what wheels are used for launching?|Rubber wheels are better option| Function|
 |16|how the rope can be launched to  target vertically or horizontally?| The lines or ropes can be deployed with a grappling hook made from titanium and allow for shipping vessels.| Function|
-|17|what  are the applications of given project?|Water rescue, industrial cable, installation, replenishment of sea etc|Function
+|17|Where to store rope?|Cardboard box is a good option |Function|
 
 ## Problem Definition :
 
