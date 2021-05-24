@@ -23,7 +23,7 @@
 ## Problem Definition :
 
 > Design a pneumatic line thrower. Budget of device should be 2500 rupees or less, 
-should be portable and handy to carry with weight of machine should be less than 1000 grams. 
+should be portable and handy to carry with weight of machine should be less than 2-3  kilograms. 
 Rope must be made up of dacron or spectra so that machine must be durable and user friendly.
 It should launch hook to cover a distance of 20 - 30 meters . 
 The lines or ropes should be deployed with a grappling hook made from titanium and allow for shipping vessels.
