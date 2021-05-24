@@ -1,24 +1,24 @@
 # Problem Definition
 
-|SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
-|-----|---------|-------|----------------------------|
-|1|what should be the distance covered by the projectile?|20-30 meters should be enough| Objective|
-|2|what should be the maximum budget of the machine?|It should be reasonable and highly efficient.| Constraints|
-|3|should the machine be portable and reliable?|Yes the machine should be portable.| Objective|
-|4|what should be the size of the hook?|It should be enough to catch the hook of the target.| Objective|
-|5|with what material should be the rope made?|Dacron or spectra can be used.| Objective|
-|6|what maximum  pressure  it must exhibit to send rope?|Enough to travel projectile at least 20-30 meters.| Constraints|
-|7|what should be the weight of the hook?|Weight must be around 500-600 grams| Constraints|
-|8|with what metal should the hook be made?|Aluminium or steel or iron can be used| Objective|
-|9|what must be the diameter of the rope?|It should be small to reach a higher target app 2 or less than 2 meters.| Objective|
-|10|what is the cost of whole project?|Cost must not exceed 2500 rupees| Constraints|
-|11|weight of whole machine?|The weight of whole machine is 2-3 kg.| Constraints|
-|12|what is rotating speed of wheel?|The wheels should rotate at its maximum speed app 10-15 m/sec| Objective|
-|13|minimum force with which the rope must launch to the given target?|The force the rope must be launched is approximately 10-20 newtons.| Constraint|
-|14|How rope is launched??|  two stepper motors  rotate in opposite directions throws away rope | Function|
-|15|what wheels are used for launching?|Rubber wheels are better option| Function|
-|16|how the rope can be launched to  target vertically or horizontally?| The lines or ropes can be deployed with a grappling hook made from titanium and allow for shipping vessels.| Function|
-|17|Where to store rope?|Cardboard box is a good option |Function|
+|SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAIN|FUNCTION|
+|-----|---------|-------|---------|---------|--------|
+|1|what should be the distance covered by the projectile?|20-30 meters should be enough| YES|
+|2|what should be the maximum budget of the machine?|It should be reasonable and highly efficient.| | YES|
+|3|should the machine be portable and reliable?|Yes the machine should be portable.| YES|
+|4|what should be the size of the hook?|It should be enough to catch the hook of the target| YES|
+|5|with what material should be the rope made?|Dacron or spectra can be used.| YES|
+|6|what maximum  pressure  it must exhibit to send rope?|Enough to travel projectile at least 20-30 meters.| |     YES|
+|7|what should be the weight of the hook?|Weight must be around 500-600 grams| |YES|
+|8|with what metal should the hook be made?|Aluminium or steel or iron can be used| YES|
+|9|what must be the diameter of the rope?|It should be small to reach a higher target app 2 or less than 2 meters.| YES|
+|10|what is the cost of whole project?|Cost must not exceed 2500 rupees| |YES|
+|11|weight of whole machine?|The weight of whole machine is 2-3 kg.| |YES|
+|12|what is rotating speed of wheel?|The wheels should rotate at its maximum speed app 10-15 m/sec| YES|
+|13|minimum force with which the rope must launch to the given target?|The force the rope must be launched is approximately 10-20 newtons.||YES|
+|14|How rope is launched??|  two stepper motors  rotate in opposite directions throws away rope |||YES|
+|15|what wheels are used for launching?|Rubber wheels are better option| ||YES|
+|16|how the rope can be launched to  target vertically or horizontally?| The lines or ropes can be deployed with a grappling hook made from titanium and allow for shipping vessels.|||YES|
+|17|Where to store rope?|Cardboard box is a good option |||YES|
 
 ## Problem Definition 1.1: [objective]
 >The device should launch hook for at least 20-30 meters. Machine should be portable ,
