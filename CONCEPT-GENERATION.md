@@ -9,3 +9,5 @@
 |6|Capablity to withstand loads| Providing constant speed|
 |7|Pulling back launched rope| Balancing  wind pressure|
 
+## FUNCTION TREE:
+![Screenshot (71)](https://user-images.githubusercontent.com/83575294/119714289-510f9880-be80-11eb-967f-6da3de5c1662.png)
