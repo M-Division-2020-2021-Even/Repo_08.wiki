@@ -8,3 +8,4 @@
 |5|Moveable machine| wheels inserted down the machine to move|
 |6|Capablity to withstand loads| Providing constant speed|
 |7|Pulling back launched rope| Balancing  wind pressure|
+
