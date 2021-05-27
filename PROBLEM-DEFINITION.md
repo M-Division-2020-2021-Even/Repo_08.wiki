@@ -15,7 +15,7 @@
 |9|what must be the diameter of the rope?|It should be small to reach a higher target app 2 or less than 2 meters.| YES|
 |10|what is the cost of whole project?|Cost must not exceed 2500 rupees| |YES|
 |11|weight of whole machine?|The weight of whole machine is 2-3 kg.| |YES|
-|12|what is rotating speed of wheel?|The wheels should rotate at its maximum speed app 10-15 m/sec| YES|
+|12|what is rotating speed of wheel?|The wheels should rotate at its maximum speed app 10-15 m/sec| ||YES|
 |13|minimum force with which the rope must launch to the given target?|The force the rope must be launched is approximately 10-20 newtons.||YES|
 |14|How rope is launched??|  two stepper motors  rotate in opposite directions throws away rope |||YES|
 |15|what wheels are used for launching?|Rubber wheels are better option| ||YES|
