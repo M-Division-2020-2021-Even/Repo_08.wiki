@@ -1,8 +1,7 @@
 
 # NEED STATEMENT:
    Launching device
-# Problem Definition
-
+# QUESTIONNAIRE :
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAIN|FUNCTION|
 |-----|---------|-------|---------|---------|--------|
 |1|what should be the distance covered by the projectile?|20-30 meters should be enough| YES|
