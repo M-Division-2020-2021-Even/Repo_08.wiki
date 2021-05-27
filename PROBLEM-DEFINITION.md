@@ -19,7 +19,7 @@
 |13|minimum force with which the rope must launch to the given target?|The force the rope must be launched is approximately 10-20 newtons.||YES|
 |14|How rope is launched??|  two stepper motors  rotate in opposite directions throws away rope |||YES|
 |15|what wheels are used for launching?|Rubber wheels are better option| ||YES|
-|16|how the rope can be launched to  target vertically or horizontally?| The lines or ropes can be deployed with a grappling hook made from titanium and allow for shipping vessels.|||YES|
+|16|how the rope can be launched to  target vertically or horizontally| it should be launched at angle of 45 degrees to reach maximum distance|||YES|
 |17|Where to store rope?|Cardboard box is a good option |||YES|
 
 ## Problem Definition 1.1: [objective]
