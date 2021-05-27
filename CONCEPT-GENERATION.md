@@ -23,5 +23,5 @@
 ![01EE](https://user-images.githubusercontent.com/83575294/119815732-7a283b80-bf09-11eb-9e14-cbf2720170f8.jpg)
 > SWATI M (01FE20BCS163)
 
-![02EE](https://user-images.githubusercontent.com/83575294/119815887-ae036100-bf09-11eb-97a5-7e011ea6cec0.jpg)
+![02EE](https://user-images.githubusercontent.com/83575294/119816130-f6228380-bf09-11eb-918f-8353d5333a8d.jpg)
 > PRAJWAL T P (01FE20BEC218)
