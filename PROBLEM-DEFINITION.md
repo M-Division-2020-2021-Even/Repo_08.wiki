@@ -23,15 +23,38 @@
 |17|Where to store rope?|Cardboard box is a good option |||YES|
 
 ## Problem Definition 1.1: [objective]
+|SL NO| OBJECTIVE|
+|-----|----------|
+|1|20-30 meters of distance should be coverd |
+|2|Machine should be portable|
+|3|size of hook should be enough to catch the hook of the target|
+|4|Dacron or spectra can be used for rope|
+|5|Aluminium or steel or iron can be used for hook|
+|6|Diameter of rope should be small to reach a higher target app 2 or less than 2 meters|
 >The device should launch hook for at least 20-30 meters. Machine should be portable ,
  material of rope should be Dacron or spectra. Hook must be made up of Aluminium or Titanium
 
 ## Problem Definition 1.2: [Constrain]
+|SL NO| CONSTARIN|
+|-----|----------|
+|1|It should be reasonable and highly efficient|
+|2|Should travel projectile at least 20-30 meters atleast|
+|3|Weight must be around 500-600 grams|
+|4|Cost must not exceed 2500 rupees|
+|5|Weight must be around 500-600 grams|
+|6|The force the rope must be launched is approximately 10-20 newtons|
 >The device should weigh  around 2-3 kilograms ,it should be reasonable and highly efficient. 
 Cost must not exceed 2500 rupees .Weight OF hook must be around 500-600 grams.
 
 
 ## Problem Definition 1.3: [Function]
+|SL NO| FUNCTION|
+|-----|---------|
+|1|The wheels should rotate at its maximum speed app 10-15 m/sec|
+|2|two stepper motors rotate in opposite directions throws away rope|
+|3|Rubber wheels are better option|
+|4|Hook should be launched at angle of 45 degrees to reach maximum distance
+|5|Cardboard box is a good option|
 > Two stepper motors should rotate in opposite directions throw away rope, Rubber wheels must be used to throw rope
  , cardboard box should  store rope.
 
