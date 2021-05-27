@@ -38,7 +38,7 @@
 |SL NO| CONSTARIN|
 |-----|----------|
 |1|It should be reasonable and highly efficient|
-|2|Should travel projectile at least 20-30 meters atleast|
+|2|Pressure on hook should be to travel projectile at least 20-30 meters at least|
 |3|Weight must be around 500-600 grams|
 |4|Cost must not exceed 2500 rupees|
 |5|Weight must be around 500-600 grams|
